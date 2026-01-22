@@ -1,0 +1,12 @@
+{
+  "timestamp": "20260122_064717",
+  "files": {
+    "data_parquet": "c:\\Users\\anand\\OneDrive\\Desktop\\Multi-agent\\data\\maats_data_20260122_064717.parquet",
+    "data_csv": "c:\\Users\\anand\\OneDrive\\Desktop\\Multi-agent\\data\\maats_data_20260122_064717.csv",
+    "zones": "c:\\Users\\anand\\OneDrive\\Desktop\\Multi-agent\\data\\maats_zones_20260122_064717.json",
+    "results_json": "c:\\Users\\anand\\OneDrive\\Desktop\\Multi-agent\\data\\maats_results_20260122_064717.json",
+    "results_csv": "c:\\Users\\anand\\OneDrive\\Desktop\\Multi-agent\\data\\maats_results_20260122_064717.csv",
+    "statistics": "c:\\Users\\anand\\OneDrive\\Desktop\\Multi-agent\\data\\maats_statistics_20260122_064717.json"
+  },
+  "version": "0.1.0"
+}
